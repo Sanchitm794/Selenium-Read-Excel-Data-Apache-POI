@@ -14,7 +14,7 @@ import java.io.IOException;
 
 public class ReadExcelData {
     public static void main(String[] args) throws IOException {
-        String excelFilePath = ".\\TestData\\TestData123.xlsx"; //Test Data File Path
+        String excelFilePath = ".\\TestData\\TestData.xlsx"; //Test Data File Path
         FileInputStream fis = new FileInputStream(excelFilePath);
         XSSFWorkbook workbook = new XSSFWorkbook(fis);
         XSSFSheet sheet = workbook.getSheet("Sheet1");
